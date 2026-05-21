@@ -1,0 +1,19 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Secrets and Environment Variables
+.env
+.env.local
+
+# Python Cache (Temporary files Python creates to run faster)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS Junk files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
